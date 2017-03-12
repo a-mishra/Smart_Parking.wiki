@@ -1,5 +1,5 @@
-Welcome to the Smart_Parking wiki!
-
+<center>Welcome to the Smart_Parking wiki!</center>
+<br>
 <a href="https://a-mishra.github.io/Smart_Parking/"># Smart_Parking</a>
 <h2>Problem Statement</h2>
 <ul> 
